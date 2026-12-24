@@ -156,3 +156,5 @@ If you try it on another Radeon, I'd like to see your numbers: card, OS, RAM, se
 ---
 
 *I diagnosed the bug and wrote the patch with Claude Code, and drafted this post with it too. The timings come from logs on my own machine. The clips are AI-generated with MiniMax H3.*
+
+If you also make 2D games: I sell [a kit of prompts and a script](https://blademakesgames.itch.io/ai-video-to-game-sprites) that turns AI video clips into character sprites. It's $9, and there's a free sample.
